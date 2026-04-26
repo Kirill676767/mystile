@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="52b292dd-648d-4a3d-8066-4430d604c8db">
+  <name>Курсовая</name>
+  <synonym>
+    <key>ru</key>
+    <value>Курсовая</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="11fde0e2-af32-4295-9bf7-4f4219dcfc00"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="bd7e8ebe-175d-4834-8325-dfe796ff63b3"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="dbe68aea-1d9d-4fb4-8c6a-c9d387857d65"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="855bd92a-dd26-4511-a85e-dee92dec3562"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="4dbe00f7-d803-411c-8757-c59763c3ef30"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="809dd69e-f297-45df-a438-7cd98e28ea11"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="988b8f68-5b8f-44dc-b4e7-ff578dc2fed8"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultStyle>Style.Стиль1</defaultStyle>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <compatibilityMode>8.3.27</compatibilityMode>
+  <languages uuid="6ddb4b34-c07c-420a-a6e4-13306992931b">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.АрендаItОборудования</subsystems>
+  <subsystems>Subsystem.ЗакупкаТоваров</subsystems>
+  <subsystems>Subsystem.ПродажаОборудования</subsystems>
+  <styles>Style.Стиль1</styles>
+  <commonModules>CommonModule.РаботаСАрендой</commonModules>
+  <commonModules>CommonModule.РаботаСДокументами</commonModules>
+  <commonModules>CommonModule.РаботаСоСправочниками</commonModules>
+  <commonModules>CommonModule.РаботаСПродажами</commonModules>
+  <catalogs>Catalog.Клиент</catalogs>
+  <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.Поставщики</catalogs>
+  <catalogs>Catalog.Склады</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <documents>Document.ВозвратОборудования</documents>
+  <documents>Document.ЗакупкаТехники</documents>
+  <documents>Document.ПродажаОборудования</documents>
+  <documents>Document.СдачаВАренду</documents>
+  <reports>Report.Итог</reports>
+  <reports>Report.ОтчетПоДокументуЗакупкеТехники</reports>
+  <reports>Report.ОтчетПоДокументуСдачаВАренду</reports>
+  <reports>Report.ОтчетПоОборудованию</reports>
+  <reports>Report.ОтчетПоПродажам</reports>
+  <dataProcessors>DataProcessor.ИмпортДанных</dataProcessors>
+  <informationRegisters>InformationRegister.ЦенаИСрокАренды</informationRegisters>
+  <informationRegisters>InformationRegister.ЦенаПокупки</informationRegisters>
+  <informationRegisters>InformationRegister.ЦенаПродажи</informationRegisters>
+  <accumulationRegisters>AccumulationRegister.ОстаткиОборудования</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.РегистрАренды</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.РегистрПродаж</accumulationRegisters>
+</mdclass:Configuration>

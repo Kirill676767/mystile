@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
+  <commandsPlacement>
+    <placementFragments>
+      <group>NavigationPanelOrdinary</group>
+      <commands>Catalog.Поставщики.StandardCommand.OpenList</commands>
+      <commands>Catalog.Клиент.StandardCommand.OpenList</commands>
+      <commands>Catalog.Номенклатура.StandardCommand.OpenList</commands>
+      <commands>Catalog.Склады.StandardCommand.OpenList</commands>
+      <commands>Catalog.Сотрудники.StandardCommand.OpenList</commands>
+      <commands>AccumulationRegister.ОстаткиОборудования.StandardCommand.OpenList</commands>
+      <commands>AccumulationRegister.РегистрПродаж.StandardCommand.OpenList</commands>
+    </placementFragments>
+    <placementFragments>
+      <group>ActionsPanelCreate</group>
+      <commands>Catalog.Сотрудники.StandardCommand.Create</commands>
+      <commands>Catalog.Клиент.StandardCommand.Create</commands>
+      <commands>Catalog.Номенклатура.StandardCommand.CreateFolder</commands>
+      <commands>Catalog.Номенклатура.StandardCommand.Create</commands>
+      <commands>Catalog.Поставщики.StandardCommand.Create</commands>
+      <commands>Catalog.Склады.StandardCommand.Create</commands>
+    </placementFragments>
+    <placementFragments>
+      <group>ActionsPanelReports</group>
+      <commands>Report.Итог.StandardCommand.Open</commands>
+    </placementFragments>
+    <placementFragments>
+      <group>ActionsPanelTools</group>
+      <commands>DataProcessor.ИмпортДанных.StandardCommand.Open</commands>
+    </placementFragments>
+  </commandsPlacement>
+</cmi:CommandInterface>

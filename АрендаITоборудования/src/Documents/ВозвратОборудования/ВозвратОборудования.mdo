@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4a036d21-8b93-413e-8435-c025e0179b1c">
+  <producedTypes>
+    <objectType typeId="384502b6-c4b0-4d64-bbec-d2eea31ff6d4" valueTypeId="be6fda44-6f4f-4fc0-b703-f7959ee0e235"/>
+    <refType typeId="0c148300-99a2-4713-8a64-77149146ecd2" valueTypeId="7e3a21ec-48ac-41e3-bf4d-f280e62af006"/>
+    <selectionType typeId="40efb551-a8c6-4cb7-97d4-150a6ff8572e" valueTypeId="5fa54097-5ed2-4c0a-9345-0cef34e38c7b"/>
+    <listType typeId="85fb9dd2-799c-402c-96ea-fd854538992a" valueTypeId="0859b57a-427f-4b22-aa05-624810872a50"/>
+    <managerType typeId="bc3b2e63-936b-4b6a-8220-cbeb6f18f0cd" valueTypeId="042710ba-2507-4018-a5a4-94d707cb5164"/>
+  </producedTypes>
+  <name>ВозвратОборудования</name>
+  <synonym>
+    <key>ru</key>
+    <value>Возврат оборудования</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ВозвратОборудования.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ВозвратОборудования.Form.ФормаДокумента</defaultObjectForm>
+  <registerRecords>AccumulationRegister.ОстаткиОборудования</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="9f3b950e-6ea6-4f60-86fb-17f8c3800dd0">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6d519d9e-2255-4efe-bd32-cb9007c71a8c">
+    <name>Склад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Склад</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Склады</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:ReferenceValue">
+      <value>Catalog.Склады.Основной</value>
+    </fillValue>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="942c3105-ad86-4c79-a23b-2e4462525d16">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="f5a325c7-b4f5-4f47-bdc5-6013378d5996">
+    <producedTypes>
+      <objectType typeId="e767e67c-cac7-4ba5-b25a-2f99ed0a93bc" valueTypeId="559bad80-b156-47fd-9ca8-2fcc103d82a5"/>
+      <rowType typeId="d091c9f7-b8a8-4af1-9b5c-58029c9ca352" valueTypeId="4c7ddf08-6467-4746-a56e-3fedf85bcb6e"/>
+    </producedTypes>
+    <name>ТабличнаяЧасть3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Табличная часть3</value>
+    </synonym>
+    <attributes uuid="b691b069-6707-4eec-96fc-d2b6738dae5a">
+      <name>Номенклатура</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="af5c45be-ce9f-4e32-a6e4-21416db2761c">
+      <name>Клиент</name>
+      <synonym>
+        <key>ru</key>
+        <value>Клиент</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Клиент</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="729d22f9-3705-4673-a279-2bdbbff2b6a9">
+      <name>ДатаВозврата</name>
+      <synonym>
+        <key>ru</key>
+        <value>Дата возврата</value>
+      </synonym>
+      <type>
+        <types>Date</types>
+        <dateQualifiers>
+          <dateFractions>Date</dateFractions>
+        </dateQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="7dc37aa6-a7c5-4826-8d2a-86782d0b1564">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>20</precision>
+          <scale>3</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Document>

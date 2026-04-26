@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ff6751cc-1183-4765-8d88-09baf080b4f7">
+  <producedTypes>
+    <objectType typeId="ed68a6e9-9ee9-457d-98eb-fa52263145d9" valueTypeId="a8ab1187-d797-425c-b3bb-591efc02c438"/>
+    <managerType typeId="2a4d50b1-8760-4238-8ed6-e7e9ea92c9b7" valueTypeId="d6f1b890-8284-4384-9a79-9e1b604e0dcd"/>
+  </producedTypes>
+  <name>ОтчетПоОборудованию</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчет по оборудованию</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ОтчетПоОборудованию.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="6403c86b-2f54-451c-bbd4-98d7878861db">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

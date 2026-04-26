@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5f1f0295-460d-473c-9246-da70a1e5300e">
+  <producedTypes>
+    <selectionType typeId="3481a93e-0134-49ab-8f7e-0a0c12829f07" valueTypeId="9fa90ca8-83d7-4b53-b956-8079928beaff"/>
+    <listType typeId="ec7608c9-913d-404c-9cfa-22b92e049e4f" valueTypeId="c4e61544-3c9a-4dbb-8c60-feec6cd69d6b"/>
+    <managerType typeId="b7a7e58f-7fb0-4e08-82c6-8f99edfd4f39" valueTypeId="5dfefc3f-7c17-42ad-9b85-4d32f6bf1145"/>
+    <recordSetType typeId="86f26f96-634f-4349-b3d2-23a01a69f68b" valueTypeId="4b547be4-bf20-4416-ab78-99c4950479bb"/>
+    <recordKeyType typeId="1c32cc5e-837f-4377-8821-e3e24b9fff89" valueTypeId="baf91dae-6104-4b8a-9880-086cf09de8dc"/>
+    <recordType typeId="53fdb5d4-2a3b-46bb-97d0-f4795e12939d" valueTypeId="155a3829-dd8e-40b3-aee4-40169b08cccc"/>
+    <recordManagerType typeId="9ac789a5-0bd1-4cba-8546-a7a37734d7ca" valueTypeId="ccc905c7-255e-44d8-839b-5da34544a24e"/>
+  </producedTypes>
+  <name>ЦенаИСрокАренды</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цена и срок аренды</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="ce6af63f-2e8c-4b3d-b8c7-481c61af4b15">
+    <name>Срок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Срок</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>20</precision>
+        <scale>1</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="37d2196e-96af-4c19-a5cd-8259cfb6736f">
+    <name>Цена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цена</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="efc0171a-7a08-49fd-ac84-1367ebc2a5fe">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

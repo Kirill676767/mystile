@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6ecfa591-0548-4ec8-a75a-e753f3359b09">
+  <producedTypes>
+    <objectType typeId="c6746760-586e-498f-b5d4-1bac8df6b148" valueTypeId="723a0dfd-cef6-46d3-a2dd-f433d8c95cf1"/>
+    <managerType typeId="5f7d6571-74bd-4f4b-ae29-16608b9a32e3" valueTypeId="55e05530-7cac-46e1-9b75-127291ee8825"/>
+  </producedTypes>
+  <name>ОтчетПоДокументуСдачаВАренду</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчет по документу сдача в аренду</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ОтчетПоДокументуСдачаВАренду.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="d06e39ae-5b63-4469-9cc8-4d7fc72a719c">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="281452d5-5284-4a47-88cd-0b94147c83ef">
+  <name>ЗакупкаТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Закупка товаров</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.ЗакупкаТехники</content>
+  <content>InformationRegister.ЦенаПокупки</content>
+  <content>Report.ОтчетПоОборудованию</content>
+  <content>AccumulationRegister.ОстаткиОборудования</content>
+  <content>Report.Итог</content>
+  <content>Report.ОтчетПоДокументуЗакупкеТехники</content>
+</mdclass:Subsystem>

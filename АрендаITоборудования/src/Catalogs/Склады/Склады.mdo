@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7e39647e-23cc-4824-8f67-bc70de0d9e4b">
+  <producedTypes>
+    <objectType typeId="e9da1281-b13b-4cd9-9b54-b8a4af1a0dae" valueTypeId="9399f040-757f-4396-95b8-2a0767650a9a"/>
+    <refType typeId="41a4678e-342e-4cab-b4bd-4f78af8ffed6" valueTypeId="42aee9a7-dc64-4133-b8a5-81715697c1b5"/>
+    <selectionType typeId="5fef7ba5-33af-4cb8-81ed-ae1f055d76a8" valueTypeId="8bfb7e4c-a223-474b-af31-8bd0b9e391b1"/>
+    <listType typeId="36a85663-6290-4ddd-a304-232e227a0cb9" valueTypeId="52473e50-96f0-4308-871c-05fb2f95791c"/>
+    <managerType typeId="977ecded-f29f-4058-b1f3-f0ac246c664d" valueTypeId="5765575b-f80c-4941-890a-ea8d6541d02e"/>
+  </producedTypes>
+  <name>Склады</name>
+  <synonym>
+    <key>ru</key>
+    <value>Склады</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Склады.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Склады.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="374ceb9f-1481-4830-a54a-07421bbdb537">
+      <name>Основной</name>
+      <description>Основной</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
